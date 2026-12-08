@@ -250,6 +250,37 @@
 
   <section class="section section--projects accent-cyan">
     <div class="section__head">
+      <h2>Technical Art</h2>
+    </div>
+
+    <ul class="project-list project-list--cols">
+
+      <li class="project-list__item">
+        <div class="project-list__text">
+          <h3>Portland from Open Data</h3>
+          <p>Portland from Open Data is a real-time environment I'm building in Unreal Engine 5.8,
+            generated entirely from public data rather than built by hand. Lidar elevation,
+            OpenStreetMap buildings, roads and land use, and Portland's street tree inventory feed a
+            Python pipeline that turns them into heightmaps and data tables. Unreal's procedural
+            tools (PCG) and a Houdini building generator then turn those into a streamed slice of
+            the city, from Forest Park to the Northwest District.</p>
+          <p>The ground uses a data-driven landscape material: land-use weightmaps set the base, and
+            the shader adds rock on steep slopes and moss and dirt by height. A custom C++ PCG node
+            assigns biomes.</p>
+          <p>The project is built to explicit performance budgets per hardware tier, profiled on a
+            mid-range laptop GPU. The same terrain pipeline also feeds my Roblox work, so one
+            dataset can drive two engines.</p>
+          <ul class="tag-list">
+            <li>Unreal Engine 5</li><li>PCG</li><li>Houdini</li><li>Python</li><li>C++</li><li>Lidar</li><li>OpenStreetMap</li>
+          </ul>
+        </div>
+      </li>
+
+    </ul>
+  </section>
+
+  <section class="section section--projects">
+    <div class="section__head">
       <h2>Graphics Programming</h2>
     </div>
 
@@ -274,27 +305,6 @@
             envelope reshapes the visuals, and the visuals can feed back into the sound.</p>
           <ul class="tag-list">
             <li>Audio Synthesis</li><li>Real-Time Graphics</li><li>Generative Art</li>
-          </ul>
-        </div>
-      </li>
-
-    </ul>
-  </section>
-
-  <section class="section section--projects">
-    <div class="section__head">
-      <h2>Technical Art</h2>
-    </div>
-
-    <ul class="project-list project-list--cols">
-
-      <li class="project-list__item">
-        <div class="project-list__text">
-          <h3>Unreal Engine & Houdini - PCG</h3>
-          <p><!-- EDIT: describe a personal graphics/rendering or creative-coding project -->
-            Procedural Content Generation demo using Unreal Engine, Houdini, and Houdini Engine.</p>
-          <ul class="tag-list">
-            <li>Unreal Engine</li><li>Houdini</li><li>Houdini Engine</li>
           </ul>
         </div>
       </li>
