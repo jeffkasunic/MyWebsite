@@ -237,10 +237,13 @@
       <li class="project-list__item">
         <div class="project-list__text">
           <h3>Generative Terrain Pipeline for Roblox Studio</h3>
-          <p>Planned: ComfyUI-generated heightmaps will be brought into Roblox Studio, with a Luau
-            tool that assigns terrain materials by slope and elevation.</p>
+          <p>Planned: A hybrid GenAI and procedural pipeline for Roblox terrain. Early tests showed
+            diffusion models struggle with heightmaps (photo-style shading, layout drift, 8-bit
+            terracing), so height comes from Houdini, with erosion and ML terrain tools, while
+            ComfyUI handles what it does well: tiling terrain textures applied as MaterialVariants.
+            A Luau tool assigns terrain materials by slope and elevation.</p>
           <ul class="tag-list">
-            <li>ComfyUI</li><li>Procedural Terrain</li><li>Roblox</li><li>Luau</li>
+            <li>ComfyUI</li><li>Houdini</li><li>Procedural Terrain</li><li>Roblox</li><li>Luau</li>
           </ul>
         </div>
       </li>
